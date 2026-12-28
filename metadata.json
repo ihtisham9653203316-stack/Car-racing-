@@ -1,0 +1,6 @@
+{
+  "name": "Apex Horizon",
+  "description": "3D open-wheel racing game with infinite procedural circuits, lofted cars, full garage customization, real-time WebSocket multiplayer, live leaderboards, and daily tournaments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
